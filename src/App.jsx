@@ -1,7 +1,9 @@
+import TodoList from "./components/TodoList";
+
 function App() {
   return (
     <div>
-      <h1>App Page Working</h1>
+      <TodoList />
     </div>
   );
 }
